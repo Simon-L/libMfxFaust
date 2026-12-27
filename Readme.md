@@ -1,4 +1,4 @@
-`FaustPrefix` must be provided, find ready-to-use standalone Faust installations here, extract them somewhere and provide the path: https://nightly.link/Simon-L/faust/workflows/libfaust/mfx-gh-actions?preview
+`FaustPrefix` must be provided, find ready-to-use standalone Faust installations here, extract them somewhere and provide the path: https://github.com/Simon-L/faust-for-mfx/releases/tag/Nightly
 
 This library is intended for use with Luajit through the FFI, `DspFaust.cpp` contains code at the end of the file that exposes functions in C namespace to easily call from Luajit, but plain C will work just as well!
 
