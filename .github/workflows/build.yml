@@ -169,10 +169,10 @@ jobs:
       - name: Check
         shell: bash
         run: |
-          tar -C MfxFaust -czf libMfxFaust-windows.tar.gz .
-          tar -C libMfxFaust.dylib -czf libMfxFaust-macos.tar.gz .
-          tar -C libMfxFaust-ubuntu-arm64 -czf libMfxFaust-ubuntu-arm64.tar.gz .
-          tar -C libMfxFaust-ubuntu-x86_64 -czf libMfxFaust-ubuntu-x86_64.tar.gz .
+          [ -d "MfxFaust" ] && tar -C MfxFaust -czf libMfxFaust-windows.tar.gz .
+          [ -d "libMfxFaust.dylib" ] && tar -C libMfxFaust.dylib -czf libMfxFaust-macos.tar.gz .
+          [ -d "libMfxFaust-ubuntu-arm64" ] && tar -C libMfxFaust-ubuntu-arm64 -czf libMfxFaust-ubuntu-arm64.tar.gz .
+          [ -d "libMfxFaust-ubuntu-x86_64" ] && tar -C libMfxFaust-ubuntu-x86_64 -czf libMfxFaust-ubuntu-x86_64.tar.gz .
       - name: Upload release assets
         uses: svenstaro/upload-release-action@v2
         with:

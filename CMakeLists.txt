@@ -144,13 +144,13 @@ ELSEIF(${CMAKE_SYSTEM_NAME} MATCHES "Darwin")
   target_link_libraries(MfxFaust PRIVATE z)
 ENDIF()
 
-# add_executable(Test_1 test/test_1.c)
-# target_link_libraries(Test_1 PUBLIC
-  # MfxFaust
-  # z
-  # zstd
-  # tinfo
-# )
+add_executable(test_1 EXCLUDE_FROM_ALL test/test_1.c)
+target_link_libraries(test_1 PUBLIC
+  MfxFaust
+  z
+  zstd
+  tinfo
+)
 
 add_custom_target(LuajitTest
   DEPENDS MfxFaust
