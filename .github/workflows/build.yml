@@ -116,7 +116,7 @@ jobs:
       matrix:
         include:
           - name: x64
-            os: macos-13
+            os: macos-15
 
     runs-on: ${{ matrix.os }}
 
